@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30621.155
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RMays.Blackjack", "RMays.Blackjack\RMays.Blackjack.csproj", "{9C7B0C01-B628-49FE-8346-E71EE6A29826}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RMays.Blackjack.Engine", "RMays.Blackjack.Engine\RMays.Blackjack.Engine.csproj", "{8D0560A7-3E90-483A-B2E4-49C67062FF04}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RMays.Blackjack.EngineTests", "RMays.Blackjack.EngineTests\RMays.Blackjack.EngineTests.csproj", "{886FE649-48F0-449D-999F-D4D35A11BFE8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9C7B0C01-B628-49FE-8346-E71EE6A29826}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C7B0C01-B628-49FE-8346-E71EE6A29826}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C7B0C01-B628-49FE-8346-E71EE6A29826}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C7B0C01-B628-49FE-8346-E71EE6A29826}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8D0560A7-3E90-483A-B2E4-49C67062FF04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D0560A7-3E90-483A-B2E4-49C67062FF04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D0560A7-3E90-483A-B2E4-49C67062FF04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D0560A7-3E90-483A-B2E4-49C67062FF04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{886FE649-48F0-449D-999F-D4D35A11BFE8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{886FE649-48F0-449D-999F-D4D35A11BFE8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{886FE649-48F0-449D-999F-D4D35A11BFE8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{886FE649-48F0-449D-999F-D4D35A11BFE8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C723B33C-AAB5-4848-A7B4-7942D91A4FBC}
+	EndGlobalSection
+EndGlobal
